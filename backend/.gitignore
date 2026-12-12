@@ -1,0 +1,20 @@
+# Environment variables (never commit this)
+.env
+
+# Hospital-specific mapping files (internal ward/unit names)
+unit_mapping_config.csv
+mapping/
+
+# Output files
+bug_drug_dataset.csv
+csv_output_final/
+*.xlsx
+
+# Downloaded FHIR JSONs
+*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
